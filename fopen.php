@@ -1,6 +1,6 @@
 <?php 
 $filename = "variable.php"; 
-$mode = "r"; 
+$mode = "w"; 
 
 // Check if the file exists before trying to open it
 if (file_exists($filename)) {
