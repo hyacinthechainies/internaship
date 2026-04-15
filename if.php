@@ -1,9 +1,9 @@
 <?php
-$age = 5;
-if ($age>=40){
-    echo "your are allowed to enter the club";
-}else{
-    echo "you are not allowed to enter the club";
+$age = 6;
+if($age>=15){
+   echo "your are allowed to vote ";
 }
-
+else{
+    echo "your are note allowed to vote";
+}
 ?>
